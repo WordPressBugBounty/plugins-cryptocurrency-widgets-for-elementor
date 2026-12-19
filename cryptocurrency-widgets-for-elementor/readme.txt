@@ -2,7 +2,7 @@
 Contributors: narinder-singh,satindersingh,coolplugins
 Tags: cryptocurrency,crypto price,bitcoin widget,elementor addon,crypto donations
 Requires at least:5.0
-Tested up to: 7.1
+Tested up to: 7.2
 Requires PHP: 5.6
 Stable tag: 1.9.4
 License: GPL2
