@@ -26,6 +26,7 @@ class ccew__Widget extends \Elementor\Widget_Base
         wp_register_script('ccew-anychart-area', esc_url(CCEW_URL) . 'assets/js/ccew-anychart-area.js', array('elementor-frontend'), esc_attr(CCEW_VERSION), true);
         wp_register_script('small-chart', esc_url(CCEW_URL) . 'assets/js/small-chart.js', array('elementor-frontend'), esc_attr(CCEW_VERSION), true);
         wp_register_script('ccew-call-ajax', esc_url(CCEW_URL) . 'assets/js/ccew-call-ajax.js', array('elementor-frontend'), esc_attr(CCEW_VERSION), true);
+        wp_localize_script('ccew-call-ajax', 'ccew_ajax_object', array('ajax_url' => admin_url('admin-ajax.php')));
         wp_register_script('ccew-numeral', esc_url(CCEW_URL) . 'assets/js/numeral.min.js', array('elementor-frontend'), esc_attr(CCEW_VERSION), true);
         wp_register_script('ccew-table-sort', esc_url(CCEW_URL) . 'assets/js/tablesort.min.js', array('elementor-frontend'), esc_attr(CCEW_VERSION), true);
         wp_register_script('ccew-datatable', esc_url(CCEW_URL) . 'assets/js/jquery.dataTables.min.js', array('elementor-frontend'), esc_attr(CCEW_VERSION), true);

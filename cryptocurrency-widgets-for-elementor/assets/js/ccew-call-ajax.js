@@ -28,7 +28,7 @@ class ccew_call_ajax extends elementorModules.frontend.handlers.Base {
         var id_selector = this.elements.$ccew_html_container;
         var data = selector.html();
    
-        var ajaxURL = selector.attr("data-ajax-url");
+        var ajaxURL = typeof ccew_ajax_object !== 'undefined' ? ccew_ajax_object.ajax_url : '';
         var wp_nonce = selector.attr("data-ajax-nonce");
         var id = id_selector.attr("id");
         var type = JSON.parse(data);

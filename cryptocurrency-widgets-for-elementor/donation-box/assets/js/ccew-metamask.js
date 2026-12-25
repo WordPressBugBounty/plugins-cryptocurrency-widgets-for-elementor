@@ -44,7 +44,8 @@ jQuery(document).ready(function ($) {
               const result = await Swal.fire({
                 title: 'Confirm amount in Ethereum',
                 allowOutsideClick: false,
-                html: `<input type="text" value="${price}" class="swal2-input" id="donation_amount" placeholder="Enter amount">`,
+                html: '<input type="text" class="swal2-input" id="donation_amount" placeholder="Enter amount">',
+                didOpen: () => { document.getElementById('donation_amount').value = price; },
                 preConfirm: () => {
                   const donationAmount = Swal.getPopup().querySelector('#donation_amount').value;
                   if (!donationAmount) {
